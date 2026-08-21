@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pact — Hackathon Frontend
 
 Agree. Work. Verify. Get Paid.
@@ -83,3 +84,7 @@ state and call handler props — every spot that needs a real backend call has
 a `// TODO:` comment pointing at the matching `services/api.ts` function.
 Swap those in as the backend comes online; the UI shape shouldn't need to
 change.
+=======
+# PACT-PROJECT
+PACT is a trust infrastructure for informal work. It helps two people who may not know each other reach a clear agreement, understand whether a quote is reasonable, protect the hirer's payment, verify completion, and build a portable record of successful transactions.
+>>>>>>> a285c27104c7812a52690cded9a27c5cbc3f587c

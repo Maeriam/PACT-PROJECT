@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { AppProvider, useApp } from './context/AppContext'
 import type { ReactNode } from 'react'
 
-// import Landing from './pages/Landing'
+import Landing from './pages/Landing'
 import Login from './pages/Login'
 import SignUpRole from './pages/SignUpRole'
 import ClientSignUp from './pages/ClientSignUp'
@@ -14,8 +14,8 @@ import ClientDashboard from './pages/client/Dashboard'
 import FindArtisan from './pages/client/FindArtisan'
 import ArtisanProfile from './pages/client/ArtisanProfile'
 import MyRequests from './pages/client/MyRequests'
-// import ClientMessages from './pages/client/Messages'
-// import ClientWallet from './pages/client/Wallet'
+import ClientMessages from './pages/client/Messages'
+import ClientWallet from './pages/client/Wallet'
 // import ClientNotifications from './pages/client/Notifications'
 // import ClientProfilePage from './pages/client/Profile'
 // import ClientSettings from './pages/client/Settings'
@@ -27,8 +27,8 @@ import MyRequests from './pages/client/MyRequests'
 import ArtisanLayout from './components/layout/ArtisanLayout'
 import ArtisanDashboard from './pages/artisan/Dashboard'
 // import Requests from './pages/artisan/Requests'
-// import ArtisanMessages from './pages/artisan/Messages'
-// import ArtisanWallet from './pages/artisan/Wallet'
+import ArtisanMessages from './pages/artisan/Messages'
+import ArtisanWallet from './pages/artisan/Wallet'
 // import Reviews from './pages/artisan/Reviews'
 // import ArtisanProfilePage from './pages/artisan/Profile'
 // import ArtisanSettings from './pages/artisan/Settings'
@@ -75,7 +75,7 @@ function AppRoutes() {
     return (
         <Routes>
             {/* Public */}
-            {/* <Route path="/" element={<Landing />} /> */}
+            <Route path="/" element={<Landing />} />
             <Route path="/login" element={<PublicOnlyRoute><Login /></PublicOnlyRoute>} />
             <Route path="/signup" element={<PublicOnlyRoute><SignUpRole /></PublicOnlyRoute>} />
             <Route path="/signup/client" element={<PublicOnlyRoute><ClientSignUp /></PublicOnlyRoute>} />
@@ -87,9 +87,9 @@ function AppRoutes() {
             <Route path="/client/find" element={<ClientRoute><FindArtisan /></ClientRoute>} />
             <Route path="/client/artisan/:id" element={<ClientRoute><ArtisanProfile /></ClientRoute>} />
             <Route path="/client/requests" element={<ClientRoute><MyRequests /></ClientRoute>} />
-            {/* <Route path="/client/messages" element={<ClientRoute><ClientMessages /></ClientRoute>} />
-            <Route path="/client/wallet" element={<ClientRoute><ClientWallet /></ClientRoute>} />
-            <Route path="/client/notifications" element={<ClientRoute><ClientNotifications /></ClientRoute>} />
+            <Route path="/client/messages" element={<ClientRoute><ClientMessages /></ClientRoute>} />
+             <Route path="/client/wallet" element={<ClientRoute><ClientWallet /></ClientRoute>} />
+            {/*  <Route path="/client/notifications" element={<ClientRoute><ClientNotifications /></ClientRoute>} />
             <Route path="/client/profile" element={<ClientRoute><ClientProfilePage /></ClientRoute>} />
             <Route path="/client/settings" element={<ClientRoute><ClientSettings /></ClientRoute>} />
             <Route path="/client/contract/:requestId" element={<ClientRoute><Contract /></ClientRoute>} />
@@ -98,11 +98,11 @@ function AppRoutes() {
             <Route path="/client/jobs/:requestId/review" element={<ClientRoute><JobReview /></ClientRoute>} /> */}
 
             {/* Artisan */}
-            {/* <Route path="/artisan" element={<ArtisanRoute><ArtisanDashboard /></ArtisanRoute>} />
-            <Route path="/artisan/requests" element={<ArtisanRoute><Requests /></ArtisanRoute>} />
+           <Route path="/artisan" element={<ArtisanRoute><ArtisanDashboard /></ArtisanRoute>} />
+            {/* <Route path="/artisan/requests" element={<ArtisanRoute><Requests /></ArtisanRoute>} /> */}
             <Route path="/artisan/messages" element={<ArtisanRoute><ArtisanMessages /></ArtisanRoute>} />
-            <Route path="/artisan/wallet" element={<ArtisanRoute><ArtisanWallet /></ArtisanRoute>} />
-            <Route path="/artisan/reviews" element={<ArtisanRoute><Reviews /></ArtisanRoute>} />
+              <Route path="/artisan/wallet" element={<ArtisanRoute><ArtisanWallet /></ArtisanRoute>} />
+             {/* <Route path="/artisan/reviews" element={<ArtisanRoute><Reviews /></ArtisanRoute>} />
             <Route path="/artisan/profile" element={<ArtisanRoute><ArtisanProfilePage /></ArtisanRoute>} />
             <Route path="/artisan/settings" element={<ArtisanRoute><ArtisanSettings /></ArtisanRoute>} />
             <Route path="/artisan/contract/:requestId" element={<ArtisanRoute><ArtisanContract /></ArtisanRoute>} />
